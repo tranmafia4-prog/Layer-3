@@ -1,0 +1,9 @@
+repeat wait() until game:IsLoaded() and game.Players.LocalPlayer
+
+-- Bảo vệ Key
+if not getgenv().Key then
+    game.Players.LocalPlayer:Kick("❌ Phải dùng Loader chính thức!")
+end
+
+-- Load trực tiếp script hub
+loadstring(game:HttpGet("https://raw.githubusercontent.com/tranmafia4-prog/Atexmi-hub-premium-key/refs/heads/main/Atexmi%20hub%20v1%20b%E1%BA%A3n%20%C4%91%E1%BA%A7u.lua"))()
